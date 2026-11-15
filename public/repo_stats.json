@@ -118,7 +118,7 @@
     "description": "A growing archive of LeetCode problem solutions",
     "stars": 0,
     "forks": 0,
-    "commits": 575,
+    "commits": 577,
     "languages": [
       {
         "name": "Python",
@@ -141,7 +141,7 @@
         "percent": 0.1
       }
     ],
-    "updated_at": "2026-09-17T17:58:22Z",
+    "updated_at": "2026-11-10T10:01:06Z",
     "license": "MIT License",
     "topics": [
       "algorithms",
@@ -150,7 +150,7 @@
       "interview-preparation",
       "problem-solving"
     ],
-    "size": 2.42,
+    "size": 2.43,
     "archived": false,
     "default_branch": "main"
   },
@@ -242,7 +242,7 @@
     "description": "A clean and minimal portfolio to present my projects and experience.",
     "stars": 0,
     "forks": 0,
-    "commits": 394,
+    "commits": 395,
     "languages": [
       {
         "name": "JavaScript",
@@ -269,7 +269,7 @@
         "percent": 0.4
       }
     ],
-    "updated_at": "2026-11-04T10:53:36Z",
+    "updated_at": "2026-11-08T05:03:54Z",
     "license": "MIT License",
     "topics": [
       "css-animations",
