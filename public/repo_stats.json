@@ -242,7 +242,7 @@
     "description": "A clean and minimal portfolio to present my projects and experience.",
     "stars": 0,
     "forks": 0,
-    "commits": 398,
+    "commits": 399,
     "languages": [
       {
         "name": "JavaScript",
@@ -277,7 +277,7 @@
       "reactjs",
       "responsive-design"
     ],
-    "size": 168.0,
+    "size": 168.01,
     "archived": false,
     "default_branch": "main"
   },
